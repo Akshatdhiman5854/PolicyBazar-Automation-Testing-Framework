@@ -1,0 +1,20 @@
+# Java build files
+target/
+*.class
+
+# Eclipse
+.settings/
+.classpath
+.project
+.apt_generated/
+.apt_generated_tests/
+
+# Test reports and generated files
+allure-results/
+test-output/
+logs/
+reports/
+
+# OS files
+.DS_Store
+Thumbs.db
